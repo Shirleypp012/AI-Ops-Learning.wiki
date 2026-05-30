@@ -55,4 +55,3 @@ AI 模型基于该领域专属数据集训练，高度垂直、高度专业。
 
 ## 补充资源
 - IBM官方文档：https://www.ibm.com/cn-zh/think/topics/aiops?regionCode=cn&amp;languageCode=zh&amp;cm-history=cn-zh
-- 学习视频：【粘贴你的视频链接】
