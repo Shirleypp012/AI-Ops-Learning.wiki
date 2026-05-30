@@ -25,4 +25,3 @@ AI 模型可不断学习环境变化与历史故障案例，持续优化分析�
 
 ## 补充资源
 - IBM官方文档：https://www.ibm.com/cn-zh/think/topics/aiops?regionCode=cn&languageCode=zh&cm-history=cn-zh
-- 学习视频：【粘贴你的视频链接】
