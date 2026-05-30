@@ -5,7 +5,7 @@
 - [什么是AIOps？](what-is-aiops)
 - [AIOps核心组件](aiops-components)
 - [智能运维AIOps的工作原理](how-aiops-works)
-- [AIOps实施指南](implement-aiops)
+- [AIOps实施指南](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/implement%E2%80%90aiops)
 - [通用 vs 领域专用AIOps工具对比](tools-comparison)
 - [AIOps与DevOps的关系](aiops-and-devops)
 - [AIOps典型应用用例](aiops-use-cases)
