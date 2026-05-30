@@ -1,0 +1,16 @@
+# 欢迎来到我的AIOps学习笔记
+本Wiki整理自IBM官方AIOps文档，按模块梳理核心知识点与配套学习资源。
+
+## 📚 知识点目录
+- [什么是AIOps？](what-is-aiops)
+- [AIOps核心组件](aiops-components)
+- [智能运维AIOps的工作原理](how-aiops-works)
+- [AIOps实施指南](implement-aiops)
+- [通用 vs 领域专用AIOps工具对比](tools-comparison)
+- [AIOps与DevOps的关系](aiops-and-devops)
+- [AIOps典型应用用例](aiops-use-cases)
+- [AIOps的优势与价值](aiops-benefits)
+
+## 🎬 配套学习资源
+- [IBM AIOps官方文档链接](https://www.ibm.com/cn-zh/think/topics/aiops)
+- [学习视频汇总](video-resources)
