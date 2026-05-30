@@ -7,7 +7,7 @@
 - [智能运维AIOps的工作原理](how-aiops-works)
 - [AIOps实施指南](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/implement%E2%80%90aiops)
 - [通用 vs 领域专用AIOps工具对比](tools-comparison)
-- [AIOps与DevOps的关系](aiops-and-devops)
+- [AIOps与DevOps的关系](https://github.com/Shirleypp012/AI-Ops-Learning/wiki/aiops-%E4%B8%8E-devops%E5%85%B3%E7%B3%BB)
 - [AIOps典型应用用例](aiops-use-cases)
 - [AIOps的优势与价值](aiops-benefits)
 
